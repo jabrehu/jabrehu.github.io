@@ -236,3 +236,5 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+.tl-chips{margin-top:.9rem}
+.tl-chips li{font-size:.72rem;padding:.24rem .55rem}
