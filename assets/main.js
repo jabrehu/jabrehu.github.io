@@ -38,14 +38,14 @@
 
   var snippet = [
     '{',
-    '  role: "Senior Full Stack Developer",',
+    '  role: "Senior Full Stack Developer & AI Engineer",',
     '  years: 11,',
-    '  backend: ["Laravel 11/12", "NestJS 10/11", "PHP 8.3"],',
-    '  frontend: ["Angular 21/22", "Vue 3", "TypeScript"],',
-    '  mobile: ["Flutter 3", "Ionic"],',
-    '  data: ["PostgreSQL 18", "MySQL 8", "MongoDB", "Redis"],',
+    '  harness: ["AGENTS.md", "Graphify", "MCP x9", "350 skills"],',
+    '  loop: ["context", "spec", "code", "gate", "memory"],',
+    '  stack: ["Laravel", "NestJS", "Angular", "TypeScript", "Flutter"],',
+    '  data: ["PostgreSQL 18", "MySQL 8", "Redis"],',
     '  infra: ["Docker", "Kubernetes", "Cloudflare"],',
-    '  focus: ["multi-tenant SaaS", "REST APIs", "integrations"],',
+    '  models: ["Claude Code", "Gemini", "Antigravity", "NotebookLM"],',
     '  available: true',
     '}'
   ];
