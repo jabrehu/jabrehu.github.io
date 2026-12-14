@@ -10,6 +10,10 @@
       var v = el.getAttribute(lang === "en" ? "data-en" : "data-es");
       if (v !== null && v !== "") el.textContent = v;
     });
+    document.querySelectorAll("[data-en-html][data-es-html]").forEach(function (el) {
+      var hv = el.getAttribute(lang === "en" ? "data-en-html" : "data-es-html");
+      if (hv !== null && hv !== "") el.innerHTML = hv;
+    });
     document.querySelectorAll(".lang-opt").forEach(function (el) {
       el.classList.toggle("active", el.getAttribute("data-code") === lang);
     });
